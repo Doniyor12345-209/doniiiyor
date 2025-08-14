@@ -1,0 +1,48 @@
+.box{
+    width: 200px;
+    height: 200px;
+    margin: 0 auto;
+    background-color: red;
+    position: relative;
+    animation: doniyor;
+    animation-iteration-count: infinite;
+    animation-duration: 3s;
+}
+
+@keyframes doniyor {
+    0%{
+    width: 200px;
+    top: 0px;
+    left: 0px;
+    height: 200px;
+    background-color: red;
+   
+    }
+
+    25%{
+        top: 0px;
+        left: 500px;
+        background-color: blue;
+    }
+
+    50%{
+        top: 500px;
+        left: 500px;
+        background-color: yellow;
+    }
+
+    75%{
+        background-color: rgb(255, 0, 183);
+        top: 500px;
+        left: 0px;
+    }
+
+    100%{
+        left: 0px;
+        top: 0px;
+    }
+
+
+  
+}
+
